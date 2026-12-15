@@ -13,8 +13,13 @@
 
 > [!WARNING]
 > This project is deprecated. M-Lab now distributes the node software as
-> a Debian package, `mlab-node`. To set up a new node, see the
-> [BYOS overview](https://www.measurementlab.net/kb/byos-overview/).
+> a Debian package, `mlab-node`.
+>
+> - **To set up a new node**, see the
+>   [BYOS overview](https://www.measurementlab.net/kb/byos-overview/).
+>
+> - **To migrate a node that runs this Docker Compose setup** to the
+>   package, see [migrating from Docker Compose](https://github.com/m-lab/byos-debian/blob/main/docs/operator/migrating.md).
 
 ## About This Project
 
